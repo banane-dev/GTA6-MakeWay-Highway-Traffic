@@ -1,8 +1,8 @@
 # MakeWay · GTA VI Highway Traffic
 
-[**Download v1.0 (ZIP)**](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0/MakeWay-1.0-VODKA.zip) · [ASI only](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0/MakeWay.asi) · [Release notes](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/tag/v1.0)
+[**Download v1.0.1 (ZIP)**](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0.1/MakeWay-1.0.1-VODKA.zip) · [ASI only](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0.1/MakeWay.asi) · [Release notes](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/tag/v1.0.1)
 
-[Install v1.0](#install) · [In-game screenshot](#in-game-screenshot) · [Illustrated guide](assets/MakeWay-Guide.jpg) · [Deutsch](docs/Deutsch.md) · [Français](docs/Francais.md)
+[Install v1.0.1](#install) · [In-game screenshot](#in-game-screenshot) · [Illustrated guide](assets/MakeWay-Guide.jpg) · [Deutsch](docs/Deutsch.md) · [Français](docs/Francais.md)
 
 ![Motorcyclist next to a white car on the highway](assets/MakeWay-Cover.jpg)
 
@@ -29,11 +29,15 @@ Leaving the highway or the driver’s seat, changing vehicles or losing gameplay
 
 ## Install
 
-For **GTA VI Story Mode 1.0.2.1** on Windows x64, build **1794606036**. Requires **VODKA** with native mods and **ViceHook** enabled. The reference setup uses ViceHook 0.3.4. The plugin checks this specific build at startup. Single-player only.
+**GTA VI Story Mode 1.0.2.1** on Windows x64 (build 1794606036). Single-player only. Use one ViceHook provider.
 
-1. With the game closed, extract **`MakeWay-1.0-VODKA.zip`** from the release assets.
-2. In VODKA, open **Mods → Folders → Open folder**. Put `MakeWay.asi` and `MakeWay.ini` directly in `mods` beside `ViceHook.dll`.
-3. Start Story Mode. On a highway, try the horn in moving traffic with space on either side.
+1. Close the game and extract the ZIP.
+2. Copy `MakeWay.asi` and `MakeWay.ini` together into **one** folder.
+   - **VISE with its ViceHook bridge** — use `plugins` beside the runner EXE. This includes VODKA Continued with VISE. LarpMoreBetter usually uses `bin\plugins`.
+   - **Standalone ViceHook** on VODKA, larp or another compatible runner — enable native mods and use the active `mods` folder containing `ViceHook.dll`.
+3. Keep your existing INI when updating. Restart the game and load Story Mode. Hold the horn in moving highway traffic where drivers have room to change lanes.
+
+**Load error 1114 or 126?** Check that the selected loader provides ViceHook and that there is only one copy of this ASI. Check `Vise.log` for VISE or `ViceHook.log` for standalone ViceHook after restarting.
 
 **Updating?** Replace just `MakeWay.asi` to keep your settings. The standalone ASI is identical to the one in the ZIP. With no INI it uses the defaults in memory. To change them, copy [MakeWay.ini](src/MakeWay.ini) from the ZIP or source. The plugin won’t create the file for you.
 
@@ -54,11 +58,11 @@ Diagnostics=0
 
 ## Check the installation
 
-Open `mods\ViceHook.log` after loading Story Mode.
+Open `Vise.log` or `ViceHook.log` after loading Story Mode.
 
 | Log entry | Meaning |
 | --- | --- |
-| `MakeWay 1.0: ready` | MakeWay loaded and passed its startup checks. |
+| `MakeWay 1.0.1: ready` | MakeWay loaded and passed its startup checks. |
 | `driver horn inactive` | The driver’s horn could not be confirmed. This is expected during boost alone. |
 | `ordinary road or exit` | The segment does not qualify. Try the main carriageway away from a junction. |
 | `highway priority on, AI flag confirmed` | The game accepted the request. Watch the cars ahead to judge their response. |
@@ -66,7 +70,7 @@ Open `mods\ViceHook.log` after loading Story Mode.
 
 If nothing changes, check the game build, both switches in the INI and the location of the files. Restart the game after replacing the ASI. When reporting an issue, include the vehicle, road type, whether you heard the horn, and only the relevant MakeWay lines with personal paths removed.
 
-**Uninstall** by closing the game and removing only `MakeWay.asi` and `MakeWay.ini` from `mods`.
+**Uninstall** by closing the game and removing only `MakeWay.asi` and `MakeWay.ini`.
 
 ## Build and verification
 

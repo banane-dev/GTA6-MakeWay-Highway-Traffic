@@ -56,7 +56,7 @@ static void pluginTests() {
         CHECK(child);
         SwitchToFiber(child);
         if (attempt==3) {
-            CHECK(!delay && logText.find("MakeWay 1.0: ready")!=std::string::npos);
+            CHECK(!delay && logText.find("MakeWay 1.0.1: ready")!=std::string::npos);
             s.bike=true;
             s.flagsA=s.flagsB=0;
             s.down=true;

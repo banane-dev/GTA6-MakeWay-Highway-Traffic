@@ -1,16 +1,29 @@
-MAKEWAY 1.0  |  GTA VI HIGHWAY TRAFFIC  |  banane-dev
+MAKEWAY 1.0.1  |  GTA VI HIGHWAY TRAFFIC  |  banane-dev
 English  /  Deutsch  /  Français
 
 ENGLISH
 
 GTA VI Story Mode 1.0.2.1, Windows x64, build 1794606036.
-Requires VODKA with native mods and ViceHook enabled (reference 0.3.4).
+ViceHook API  |  Standalone / VISE
 Single-player only. The game, launcher and loader are separate.
 
-1. Close the game. In VODKA, open Mods > Folders > Open folder.
-2. Copy MakeWay.asi and MakeWay.ini into mods beside ViceHook.dll.
-   To keep existing settings, replace the ASI only.
-3. Start Story Mode. Look for "MakeWay 1.0: ready" in mods\ViceHook.log.
+Close the game and extract the ZIP.
+
+Copy MakeWay.asi and MakeWay.ini together into one folder.
+
+VISE with its ViceHook bridge — use plugins beside the runner EXE. This includes
+VODKA Continued with VISE. LarpMoreBetter usually uses bin\plugins.
+
+Standalone ViceHook on VODKA, larp or another compatible runner — enable native
+mods and use the active mods folder containing ViceHook.dll.
+
+Keep your existing INI when updating.
+
+Load error 1114 or 126? Check that the selected loader provides ViceHook and
+that there is only one copy of this ASI. Check Vise.log for VISE or ViceHook.log
+for standalone ViceHook after restarting.
+
+Start Story Mode. Look for "MakeWay 1.0.1: ready" in Vise.log or ViceHook.log.
 
 Drive a car or motorcycle on a highway and hold the regular horn.
 MakeWay asks traffic to yield while your horn sounds. Boost alone does
@@ -33,15 +46,27 @@ To uninstall, close the game and remove only MakeWay.asi and MakeWay.ini.
 DEUTSCH
 
 GTA VI im Story-Modus, Version 1.0.2.1, Windows x64, Build 1794606036.
-VODKA mit aktiven nativen Mods und ViceHook (Referenzversion 0.3.4).
+ViceHook API  |  Standalone / VISE
 Nur für den Einzelspieler. Spiel, Launcher und Loader sind separat nötig.
 
-1. Beende das Spiel. Öffne in VODKA Mods > Folders > Open folder.
-2. Kopiere MakeWay.asi und MakeWay.ini in den Ordner mods neben
-   ViceHook.dll. Ersetze bei einem Update nur die ASI, um deine
-   Einstellungen zu behalten.
-3. Starte den Story-Modus. Suche in mods\ViceHook.log nach
-   "MakeWay 1.0: ready".
+Schließe das Spiel und entpacke die ZIP-Datei.
+
+Kopiere MakeWay.asi und MakeWay.ini zusammen in einen Ordner.
+
+VISE mit ViceHook-Brücke — nutze plugins neben der EXE des Runners. Das gilt
+auch für VODKA Continued mit VISE. Bei LarpMoreBetter ist es meist bin\plugins.
+
+Eigenständiges ViceHook bei VODKA, larp oder einem kompatiblen Runner —
+aktiviere native Mods und nutze den aktiven mods-Ordner mit ViceHook.dll.
+
+Behalte beim Update deine INI.
+
+Ladefehler 1114 oder 126? Prüfe, ob der gewählte Loader ViceHook bereitstellt
+und die ASI nur einmal installiert ist. Prüfe nach dem Neustart Vise.log bei
+VISE oder ViceHook.log bei eigenständigem ViceHook.
+
+Starte den Story-Modus. Suche in Vise.log oder ViceHook.log nach
+"MakeWay 1.0.1: ready".
 
 Halte im Auto oder auf dem Motorrad auf einer Autobahn die normale Hupe
 gedrückt. Solange du hupst, bittet MakeWay den Verkehr um Platz. Reiner
@@ -59,14 +84,28 @@ Zum Entfernen das Spiel beenden und nur MakeWay.asi und MakeWay.ini löschen.
 FRANÇAIS
 
 GTA VI en mode Histoire, version 1.0.2.1, Windows x64, build 1794606036.
-VODKA avec les mods natifs et ViceHook activés (version de référence 0.3.4).
+ViceHook API  |  Standalone / VISE
 Jeu solo uniquement. Le jeu, le lanceur et le chargeur sont fournis séparément.
 
-1. Fermez le jeu. Dans VODKA, ouvrez Mods > Folders > Open folder.
-2. Copiez MakeWay.asi et MakeWay.ini dans le dossier mods à côté de
-   ViceHook.dll. Pour conserver vos réglages, remplacez uniquement le fichier ASI.
-3. Lancez le mode Histoire et cherchez "MakeWay 1.0: ready" dans
-   mods\ViceHook.log.
+Fermez le jeu et décompressez le ZIP.
+
+Copiez MakeWay.asi et MakeWay.ini dans un seul dossier.
+
+VISE avec son interface ViceHook — utilisez plugins à côté de l’exécutable, y
+compris sur VODKA Continued avec VISE. Sur LarpMoreBetter, il s’agit
+généralement de bin\plugins.
+
+ViceHook autonome sur VODKA, larp ou un autre environnement compatible — activez
+les mods natifs et utilisez le dossier mods actif contenant ViceHook.dll.
+
+Conservez votre fichier INI lors des mises à jour.
+
+Erreur 1114 ou 126 ? Vérifiez que le chargeur fournit ViceHook et qu’il existe
+une seule copie de ce fichier ASI. Après redémarrage, consultez Vise.log pour
+VISE ou ViceHook.log pour ViceHook autonome.
+
+Lancez le mode Histoire et cherchez "MakeWay 1.0.1: ready" dans
+Vise.log ou ViceHook.log.
 
 En voiture ou à moto sur autoroute, maintenez le klaxon pour demander
 aux autres conducteurs de vous laisser passer. Le nitro seul ne déclenche

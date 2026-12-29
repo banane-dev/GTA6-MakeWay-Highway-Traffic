@@ -1,6 +1,6 @@
 # MakeWay · Circulation sur autoroute dans GTA VI
 
-[**Télécharger la v1.0 (ZIP)**](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0/MakeWay-1.0-VODKA.zip) · [ASI seule](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0/MakeWay.asi) · [Notes de version](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/tag/v1.0)
+[**Télécharger la v1.0.1 (ZIP)**](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0.1/MakeWay-1.0.1-VODKA.zip) · [ASI seule](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0.1/MakeWay.asi) · [Notes de version](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/tag/v1.0.1)
 
 [Installation](#installation) · [Capture en jeu](#capture-en-jeu) · [Guide illustré en anglais](../assets/MakeWay-Guide.jpg) · [English](../README.md) · [Deutsch](Deutsch.md)
 
@@ -29,11 +29,15 @@ La demande prend fin si vous quittez l’autoroute ou le poste de conduite, chan
 
 ## Installation
 
-Pour **GTA VI 1.0.2.1** en mode Histoire sur Windows x64, build **1794606036**. Il faut **VODKA** avec les mods natifs et **ViceHook** activés. La configuration de référence utilise ViceHook 0.3.4. Le mod vérifie la version du jeu au démarrage. Jeu solo uniquement.
+**GTA VI en mode Histoire 1.0.2.1** sous Windows x64 (build 1794606036). Mode solo uniquement. Utilisez une seule version de ViceHook.
 
-1. Téléchargez **`MakeWay-1.0-VODKA.zip`** parmi les fichiers de la version 1.0. Fermez le jeu et décompressez l’archive.
-2. Dans VODKA, ouvrez **Mods → Folders → Open folder**. Copiez `MakeWay.asi` et `MakeWay.ini` directement dans le dossier `mods`, à côté de `ViceHook.dll`.
-3. Lancez le mode Histoire. Essayez le klaxon sur une portion droite d’autoroute où les véhicules ont de la place pour se décaler.
+1. Fermez le jeu et décompressez le ZIP.
+2. Copiez `MakeWay.asi` et `MakeWay.ini` dans **un seul** dossier.
+   - **VISE avec son interface ViceHook** — utilisez `plugins` à côté de l’exécutable, y compris sur VODKA Continued avec VISE. Sur LarpMoreBetter, il s’agit généralement de `bin\plugins`.
+   - **ViceHook autonome** sur VODKA, larp ou un autre environnement compatible — activez les mods natifs et utilisez le dossier `mods` actif contenant `ViceHook.dll`.
+3. Conservez votre fichier INI lors des mises à jour. Relancez le jeu en mode Histoire. Maintenez le klaxon sur une autoroute où les véhicules ont la place de changer de voie.
+
+**Erreur 1114 ou 126 ?** Vérifiez que le chargeur fournit ViceHook et qu’il existe une seule copie de ce fichier ASI. Après redémarrage, consultez `Vise.log` pour VISE ou `ViceHook.log` pour ViceHook autonome.
 
 **Pour une mise à jour**, remplacez uniquement `MakeWay.asi` afin de conserver vos réglages. Le fichier ASI séparé est identique à celui du ZIP. En l’absence du fichier INI, le mod applique les valeurs par défaut sans créer de fichier. Pour les modifier, copiez [MakeWay.ini](../src/MakeWay.ini) depuis le ZIP ou les sources.
 
@@ -54,14 +58,14 @@ Diagnostics=0
 
 ## Vérification et désinstallation
 
-Cherchez `MakeWay 1.0: ready` dans `mods\ViceHook.log`. En cas de problème, vérifiez la version du jeu, les deux premiers réglages du fichier INI et l’emplacement des fichiers. Relancez le jeu après avoir remplacé le fichier ASI.
+Cherchez `MakeWay 1.0.1: ready` dans `Vise.log` ou `ViceHook.log`. En cas de problème, vérifiez la version du jeu, les deux premiers réglages du fichier INI et l’emplacement des fichiers. Relancez le jeu après avoir remplacé le fichier ASI.
 
 - `driver horn inactive` signifie que le mod n’a pas détecté votre klaxon. C’est normal si vous utilisez uniquement le nitro.
 - `ordinary road or exit` indique que le tronçon ne convient pas. Essayez sur la chaussée principale, à distance des sorties.
 - `highway priority on, AI flag confirmed` confirme que le jeu a accepté la demande. Observez les véhicules devant vous pour voir leur réaction.
 - `priority off` indique la durée de la demande et la raison de son arrêt.
 
-Pour désinstaller le mod, fermez le jeu et supprimez uniquement `MakeWay.asi` et `MakeWay.ini` du dossier `mods`.
+Pour désinstaller le mod, fermez le jeu et supprimez uniquement `MakeWay.asi` et `MakeWay.ini`.
 
 ## Crédits
 

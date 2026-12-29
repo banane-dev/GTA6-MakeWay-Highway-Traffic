@@ -1,6 +1,6 @@
 # MakeWay · Autobahnverkehr in GTA VI
 
-[**Version 1.0 herunterladen (ZIP)**](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0/MakeWay-1.0-VODKA.zip) · [Nur ASI](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0/MakeWay.asi) · [Versionshinweise](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/tag/v1.0)
+[**Version 1.0.1 herunterladen (ZIP)**](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0.1/MakeWay-1.0.1-VODKA.zip) · [Nur ASI](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/download/v1.0.1/MakeWay.asi) · [Versionshinweise](https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/tag/v1.0.1)
 
 [Installation](#installation) · [Screenshot](#screenshot-aus-dem-spiel) · [Bebilderte Kurzanleitung auf Englisch](../assets/MakeWay-Guide.jpg) · [English](../README.md) · [Français](Francais.md)
 
@@ -29,11 +29,15 @@ Wenn du die Autobahn oder den Fahrersitz verlässt, das Fahrzeug wechselst oder 
 
 ## Installation
 
-Du brauchst **GTA VI 1.0.2.1** im Story-Modus (Windows x64, Build **1794606036**), **VODKA** mit aktivierten nativen Mods und **ViceHook**. Die Referenzinstallation verwendet ViceHook 0.3.4. MakeWay prüft beim Start den Spielbuild. Nur für den Einzelspieler.
+**GTA VI Story-Modus 1.0.2.1** für Windows x64 (Build 1794606036). Nur Einzelspieler. Verwende genau eine ViceHook-Variante.
 
-1. Beende das Spiel und entpacke **`MakeWay-1.0-VODKA.zip`** aus den Release-Dateien.
-2. Öffne in VODKA **Mods → Folders → Open folder**. Kopiere `MakeWay.asi` und `MakeWay.ini` direkt neben `ViceHook.dll` in den Ordner `mods`.
-3. Starte den Story-Modus. Probiere die Hupe auf einem geraden Autobahnabschnitt mit fließendem Verkehr und seitlichem Platz aus.
+1. Schließe das Spiel und entpacke die ZIP-Datei.
+2. Kopiere `MakeWay.asi` und `MakeWay.ini` zusammen in **einen** Ordner.
+   - **VISE mit ViceHook-Brücke** — nutze `plugins` neben der EXE des Runners. Das gilt auch für VODKA Continued mit VISE. Bei LarpMoreBetter ist es meist `bin\plugins`.
+   - **Eigenständiges ViceHook** bei VODKA, larp oder einem kompatiblen Runner — aktiviere native Mods und nutze den aktiven `mods`-Ordner mit `ViceHook.dll`.
+3. Behalte beim Update deine INI. Starte das Spiel neu und lade den Story-Modus. Halte auf einer Autobahn die Hupe gedrückt, wenn die anderen Fahrzeuge Platz zum Ausweichen haben.
+
+**Ladefehler 1114 oder 126?** Prüfe, ob der gewählte Loader ViceHook bereitstellt und die ASI nur einmal installiert ist. Prüfe nach dem Neustart `Vise.log` bei VISE oder `ViceHook.log` bei eigenständigem ViceHook.
 
 **Beim Update** kannst du nur `MakeWay.asi` ersetzen, um deine Einstellungen zu behalten. Die einzelne ASI ist bytegleich mit der im ZIP. Fehlt die INI, nutzt MakeWay die Standardwerte, ohne eine Datei anzulegen. Zum Anpassen kannst du [MakeWay.ini](../src/MakeWay.ini) aus dem ZIP oder dem Quellcode übernehmen.
 
@@ -54,14 +58,14 @@ Diagnostics=0
 
 ## Prüfung und Deinstallation
 
-Suche in `mods\ViceHook.log` nach `MakeWay 1.0: ready`. Bei Problemen prüfe den Spielbuild, die beiden Schalter in der INI und den Ablageort der Dateien. Starte das Spiel nach einem Austausch der ASI neu.
+Suche in `Vise.log` oder `ViceHook.log` nach `MakeWay 1.0.1: ready`. Bei Problemen prüfe den Spielbuild, die beiden Schalter in der INI und den Ablageort der Dateien. Starte das Spiel nach einem Austausch der ASI neu.
 
 - `driver horn inactive` bedeutet, dass MakeWay keine aktive Fahrerhupe erkannt hat. Das ist bei reinem Boost zu erwarten.
 - `ordinary road or exit` weist auf einen ungeeigneten Abschnitt hin. Versuche es auf der Hauptfahrbahn abseits einer Ausfahrt.
 - `highway priority on, AI flag confirmed` bestätigt, dass das Spiel die Anfrage angenommen hat. Ob Fahrer ausweichen, siehst du am Verkehr vor dir.
 - `priority off` nennt Dauer und Grund für das Ende der Anfrage.
 
-Zum Entfernen beendest du das Spiel und löschst nur `MakeWay.asi` und `MakeWay.ini` aus `mods`.
+Zum Entfernen beendest du das Spiel und löschst nur `MakeWay.asi` und `MakeWay.ini`.
 
 ## Quellen und Hinweise
 

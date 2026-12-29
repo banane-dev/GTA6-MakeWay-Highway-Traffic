@@ -1,5 +1,6 @@
 #pragma once
 #include "lanes.hpp"
+#include "mod_host.hpp"
 #include <cstdio>
 #include <cwchar>
 #include <iterator>
@@ -68,13 +69,8 @@ struct Hook {
             bind("nativeInit",init) && bind("nativePush64",push) && bind("nativeCall",call);
     }
     Settings settings() const {
-        // The ASI may be loaded from a temporary copy by ViceHook.
-        wchar_t file[1024]{};
-        const DWORD length=GetModuleFileNameW(dll,file,1024);
-        if (length==0 || length>=std::size(file)) return {};
-        auto* slash=std::wcsrchr(file,L'\\');
-        if (!slash || wcscpy_s(slash+1,std::size(file)-(slash+1-file),L"MakeWay.ini")) return {};
-        return readSettings(file);
+        const auto file=modhost::ini(L"MakeWay");
+        return file.empty() ? Settings{} : readSettings(file.c_str());
     }
     template<class T> void arg(const T& v) const {
         static_assert(sizeof(T)<=16);

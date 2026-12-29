@@ -29,7 +29,7 @@ struct Runtime {
             hook.log(msg);
             return false;
         }
-        hook.log("MakeWay 1.0: ready. Highway only, driver horn audio required.");
+        hook.log("MakeWay 1.0.1: ready. Highway only, driver horn audio required.");
         return true;
     }
 
