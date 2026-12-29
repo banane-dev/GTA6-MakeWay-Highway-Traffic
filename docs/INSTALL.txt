@@ -1,0 +1,85 @@
+MAKEWAY 1.0  |  GTA VI HIGHWAY TRAFFIC  |  banane-dev
+English  /  Deutsch  /  Français
+
+ENGLISH
+
+GTA VI Story Mode 1.0.2.1, Windows x64, build 1794606036.
+Requires VODKA with native mods and ViceHook enabled (reference 0.3.4).
+Single-player only. The game, launcher and loader are separate.
+
+1. Close the game. In VODKA, open Mods > Folders > Open folder.
+2. Copy MakeWay.asi and MakeWay.ini into mods beside ViceHook.dll.
+   To keep existing settings, replace the ASI only.
+3. Start Story Mode. Look for "MakeWay 1.0: ready" in mods\ViceHook.log.
+
+Drive a car or motorcycle on a highway and hold the regular horn.
+MakeWay asks traffic to yield while your horn sounds. Boost alone does
+nothing to traffic. Release the horn to end the request. The game
+decides which drivers respond. A lane change is never guaranteed.
+Some exits and city streets do not qualify, regardless of speed.
+
+Edit MakeWay.ini with the game closed. Restart to apply your settings.
+If the file is absent, MakeWay uses these defaults without creating it.
+
+[MakeWay]
+Enabled=1
+TrafficPriority=1
+Diagnostics=0
+
+Use Enabled=0 to disable the mod or TrafficPriority=0 to stop requests.
+Use Diagnostics=1 for more detail about horn and road checks.
+To uninstall, close the game and remove only MakeWay.asi and MakeWay.ini.
+
+DEUTSCH
+
+GTA VI im Story-Modus, Version 1.0.2.1, Windows x64, Build 1794606036.
+VODKA mit aktiven nativen Mods und ViceHook (Referenzversion 0.3.4).
+Nur für den Einzelspieler. Spiel, Launcher und Loader sind separat nötig.
+
+1. Beende das Spiel. Öffne in VODKA Mods > Folders > Open folder.
+2. Kopiere MakeWay.asi und MakeWay.ini in den Ordner mods neben
+   ViceHook.dll. Ersetze bei einem Update nur die ASI, um deine
+   Einstellungen zu behalten.
+3. Starte den Story-Modus. Suche in mods\ViceHook.log nach
+   "MakeWay 1.0: ready".
+
+Halte im Auto oder auf dem Motorrad auf einer Autobahn die normale Hupe
+gedrückt. Solange du hupst, bittet MakeWay den Verkehr um Platz. Reiner
+Boost löst keine Anfrage aus. Beim Loslassen endet sie. Das Spiel
+entscheidet, wer ausweicht. Eine freie Spur ist nicht garantiert.
+An manchen Ausfahrten und auf Stadtstraßen bleibt es unabhängig vom
+Tempo bei der normalen Hupe.
+
+Bearbeite MakeWay.ini bei geschlossenem Spiel. Die Standardwerte stehen
+oben. Ohne INI verwendet MakeWay diese Werte, ohne die Datei anzulegen.
+Enabled=0 deaktiviert die Mod. TrafficPriority=0 schaltet die Anfragen ab.
+Diagnostics=1 gibt mehr Details zu Hupe und Straßentyp im Log aus.
+Zum Entfernen das Spiel beenden und nur MakeWay.asi und MakeWay.ini löschen.
+
+FRANÇAIS
+
+GTA VI en mode Histoire, version 1.0.2.1, Windows x64, build 1794606036.
+VODKA avec les mods natifs et ViceHook activés (version de référence 0.3.4).
+Jeu solo uniquement. Le jeu, le lanceur et le chargeur sont fournis séparément.
+
+1. Fermez le jeu. Dans VODKA, ouvrez Mods > Folders > Open folder.
+2. Copiez MakeWay.asi et MakeWay.ini dans le dossier mods à côté de
+   ViceHook.dll. Pour conserver vos réglages, remplacez uniquement le fichier ASI.
+3. Lancez le mode Histoire et cherchez "MakeWay 1.0: ready" dans
+   mods\ViceHook.log.
+
+En voiture ou à moto sur autoroute, maintenez le klaxon pour demander
+aux autres conducteurs de vous laisser passer. Le nitro seul ne déclenche
+aucune demande. Relâchez le klaxon pour mettre fin à la demande. Le jeu
+décide qui s’écarte. Le passage n’est pas garanti. Certaines bretelles et
+les rues en ville sont exclues, quelle que soit votre vitesse.
+
+Modifiez MakeWay.ini une fois le jeu fermé, puis relancez le jeu. Sans
+fichier INI, MakeWay applique les valeurs par défaut indiquées plus haut
+sans créer de fichier. Enabled=0 désactive le mod. TrafficPriority=0 coupe
+les demandes. Diagnostics=1 ajoute des précisions dans le journal.
+Pour désinstaller le mod, fermez le jeu et supprimez uniquement MakeWay.asi
+et MakeWay.ini.
+
+Credits / Quellen und Lizenzhinweise / Crédits et licences
+NOTICES.txt
